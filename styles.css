@@ -2,11 +2,11 @@ body {
 	background-color: #86b386;
 	font-family: serif;
 }
-h1, h2, h3, h4 { 
+h2, h3, h4 { 
 	color: #465e46;
 	font-size: 100px;
 }
-title {
+h1 {
 	color: #070907;
 	text-align: center;
 	font-size: 500px;
