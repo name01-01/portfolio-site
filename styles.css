@@ -4,7 +4,7 @@ body {
 }
 h2, h3, h4 { 
 	color: #465e46;
-	font-size: 50px;
+	font-size: 32px;
 }
 h1 {
 	color: #070907;
@@ -13,5 +13,5 @@ h1 {
 }
 p {
 	color: #070907;
-	font-size: 50px;
+	font-size: 25px;
 }
