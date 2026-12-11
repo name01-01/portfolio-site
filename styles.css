@@ -1,0 +1,17 @@
+body {
+	background-color: #86b386;
+	font-family: serif;
+}
+h1, h2, h3, h4 { 
+	color: #465e46;
+	font-size: 100px;
+}
+title {
+	color: 070907;
+	text-align: center;
+	font-size: 200px;
+}
+p {
+	color: 070907;
+	font-size: 50px;
+}
